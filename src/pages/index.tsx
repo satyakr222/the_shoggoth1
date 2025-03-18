@@ -11,7 +11,6 @@ import { Logos } from "@/components/logos/Logos";
 import { Pricing } from "@/components/pricing/Pricing";
 import { Barlow } from "next/font/google";
 import { Hero1 } from "@/components/ui/Hero1";
-import Lanjam from "@/components/ui/Lanjam";
 import {HeroHighlightDemo} from "@/components/ui/Lanjam1";
 
 import { Supports } from "@/components/About/Supports";
