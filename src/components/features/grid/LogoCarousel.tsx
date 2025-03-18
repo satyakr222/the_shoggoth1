@@ -69,8 +69,7 @@ interface LogoColumnProps {
 }
 
 // LogoColumn component: Displays a single column of animated logos
-LogoCarousel.displayName = 'LogoCarousel';
-  const LogoColumn: React.FC<LogoColumnProps> = React.memo(
+const LogoColumn: React.FC<LogoColumnProps> = React.memo(
   ({ logos, index, currentTime }) => {
     const cycleInterval = 2000 // Time each logo is displayed (in milliseconds)
     const columnDelay = index * 200 // Stagger the start of each column's animation
