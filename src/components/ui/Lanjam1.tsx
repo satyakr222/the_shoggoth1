@@ -6,6 +6,7 @@ import { SectionSubheading } from "../utils/SectionSubheading";
 import { Shivaji } from "../features/scroll/Shivaji";
 import Image from "next/image";
 import img1 from "./../../../public/gif/1.gif";
+import { Logos1 } from "../features/grid/Logos1";
 
 
 export function HeroHighlightDemo() {
@@ -45,6 +46,7 @@ export function HeroHighlightDemo() {
         </motion.h1>
       </HeroHighlight>
       <Shivaji />
+      <Logos1/ >
      
     </div>
   );
