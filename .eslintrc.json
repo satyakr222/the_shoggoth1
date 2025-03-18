@@ -3,6 +3,7 @@
   "rules": {
     "@next/next/no-img-element": "off",
     "react/no-unescaped-entities": 0,
-    "react-hooks/exhaustive-deps": "off"
+    "react-hooks/exhaustive-deps": "off",
+    "react/display-name": "off"
   }
 }
