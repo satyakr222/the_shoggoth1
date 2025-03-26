@@ -29,7 +29,7 @@ export const HeroHighlight = ({
   return (
     <div
       className={cn(
-        "relative h-[40rem] flex items-center bg-beige dark:bg-black justify-center w-full group",
+        "relative h-[50rem] md:h-[40rem] flex items-center bg-beige dark:bg-black justify-center w-full group",
         containerClassName
       )}
       onMouseMove={handleMouseMove}

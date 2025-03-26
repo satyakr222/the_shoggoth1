@@ -1,0 +1,17 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_441_2824)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M28 39C36.2843 39 43 32.2843 43 24C43 15.7157 36.2843 9 28 9C19.7157 9 13 15.7157 13 24C13 32.2843 19.7157 39 28 39ZM28 40C36.8366 40 44 32.8366 44 24C44 15.1634 36.8366 8 28 8C19.1634 8 12 15.1634 12 24C12 32.8366 19.1634 40 28 40Z" fill="#CBF41C" style="fill:#CBF41C;fill:color(display-p3 0.7961 0.9569 0.1098);fill-opacity:1;"/>
+<path d="M50 21.5L64.6236 15.8455C77.5672 10.8407 92.1889 16.5617 98.2991 29.0216V29.0216C105.841 44.4007 97.1918 62.8072 80.5392 66.8178L55.0987 72.9448C37.5958 77.1602 30.4127 98.1409 41.6593 112.199V112.199C50.3271 123.034 66.2389 124.552 76.7992 115.552L101.5 94.5M101.5 94.5V107M101.5 94.5H88.5" stroke="white" style="stroke:white;stroke:white;stroke-opacity:1;"/>
+<path d="M40.8336 57.5407L35 51.7071L35.7071 51L41.5407 56.8336L47.3744 51L48.0815 51.7071L42.2478 57.5407L48.0815 63.3744L47.3744 64.0815L41.5407 58.2478L35.7071 64.0815L35 63.3744L40.8336 57.5407Z" fill="#2869F6" style="fill:#2869F6;fill:color(display-p3 0.1569 0.4118 0.9647);fill-opacity:1;"/>
+<rect x="51.5" y="88.5" width="19" height="19" rx="3.5" stroke="#2869F6" style="stroke:#2869F6;stroke:color(display-p3 0.1569 0.4118 0.9647);stroke-opacity:1;"/>
+<path d="M80.0439 31.0256L88.7302 46.5402C90.0364 48.8732 88.35 51.75 85.6762 51.75L68.5415 51.7501C65.8859 51.7501 64.1977 48.9085 65.4677 46.5762L73.9161 31.0616C75.2332 28.643 78.6985 28.6226 80.0439 31.0256Z" stroke="#2869F6" style="stroke:#2869F6;stroke:color(display-p3 0.1569 0.4118 0.9647);stroke-opacity:1;"/>
+<circle cx="111" cy="83" r="8.5" stroke="#CBF41C" style="stroke:#CBF41C;stroke:color(display-p3 0.7961 0.9569 0.1098);stroke-opacity:1;"/>
+<circle cx="18" cy="83" r="9.5" stroke="#2869F6" style="stroke:#2869F6;stroke:color(display-p3 0.1569 0.4118 0.9647);stroke-opacity:1;"/>
+<circle cx="111" cy="16" r="4.5" stroke="#2869F6" style="stroke:#2869F6;stroke:color(display-p3 0.1569 0.4118 0.9647);stroke-opacity:1;"/>
+</g>
+<defs>
+<clipPath id="clip0_441_2824">
+<rect width="128" height="128" fill="white" style="fill:white;fill:white;fill-opacity:1;"/>
+</clipPath>
+</defs>
+</svg>

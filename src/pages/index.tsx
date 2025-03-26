@@ -4,7 +4,6 @@ import Carousel from "@/components/features/carousel/Carousel";
 import { CodeDemo } from "@/components/features/code/CodeDemo";
 import { FeatureGrid } from "@/components/features/grid/FeatureGrid";
 import { Stats } from "@/components/features/stats/Stats";
-import { Footer } from "@/components/footer/Footer";
 import { Hero } from "@/components/hero/Hero";
 import { Shivaji } from "@/components/features/scroll/Shivaji";
 import { Logos } from "@/components/logos/Logos";
@@ -16,6 +15,7 @@ import {HeroHighlightDemo} from "@/components/ui/Lanjam1";
 import { Supports } from "@/components/About/Supports";
 import TimelineAnimation from "@/components/ui/scroll-text";
 import { Folio } from "@/components/ui/Portfolio";
+import { Footer } from "@/components/footer/Footer";
 
 
 
@@ -38,7 +38,7 @@ export default function Home() {
     
 
       {/* <Supports /> */}
-      <Stats />
+      <Stats /> 
       <TimelineAnimation />
    
 
@@ -51,6 +51,7 @@ export default function Home() {
       {/* <Pricing /> */}
       <CTA />
       <Footer />
+
     </main>
   );
 }

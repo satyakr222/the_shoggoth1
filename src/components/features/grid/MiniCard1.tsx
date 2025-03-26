@@ -4,10 +4,13 @@ import { CalloutChip } from "../../utils/CalloutChip";
 import { motion } from "framer-motion";
 import { FiLink, FiPlay, FiVideo, FiCamera, FiFilm } from "react-icons/fi";
 import { BubbleButton } from "@/components/buttons/BubbleButton";
+import { useRouter } from 'next/router';
 
 export const MiniCard1 = () => {
+  const router = useRouter();
   return (
-    <Card className="flex flex-col p-6 h-full relative overflow-hidden bg-white/5 backdrop-blur-sm">
+     <div className="col-span-2 h-[380px] md:h-[434px] md:col-span-1">
+      <Card className=" flex flex-col p-6 h-full relative overflow-hidden bg-white/5 backdrop-blur-sm">
       {/* Background video-related SVG animation */}
       <div className="absolute -right-4 -top-4 opacity-5 pointer-events-none overflow-hidden">
         <motion.svg
@@ -89,13 +92,19 @@ export const MiniCard1 = () => {
         whileHover={{ scale: 1.02 }}
         whileTap={{ scale: 0.98 }}
       >
-        <BubbleButton className="w-full py-2 bg-green-600 hover:bg-green-700 text-white rounded-lg flex items-center justify-center">
-          Call to action
+        <BubbleButton 
+          onClick={() => router.push('/signin')}
+          className="w-full py-2 bg-green-600 hover:bg-green-700 text-white rounded-lg flex items-center justify-center"
+        >
+          Contact Now
         </BubbleButton>
       </motion.div>
       
       <Ping />
     </Card>
+     </div>
+    
+ 
   );
 };
 

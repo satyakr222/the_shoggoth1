@@ -1,5 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { motion } from 'framer-motion';
 import { Highlight } from './hero-highlight';
+import sv from "./../../../public/cards/11.svg"
+import Image from "next/image";
 
 interface CardType {
   bgColor: string;
@@ -11,7 +14,7 @@ interface CardType {
 const DesignSubscriptionSection: React.FC = () => {
   // State for animation of service tags in the Request section
   const scrollContainerRef = useRef<HTMLDivElement>(null);
-  
+
   // State for the card carousel in the Receive section
   const [currentCardIndex, setCurrentCardIndex] = useState<number>(0);
   const [isFlipping, setIsFlipping] = useState<boolean>(false);
@@ -39,8 +42,13 @@ const DesignSubscriptionSection: React.FC = () => {
   
   // Service tags for the Request section
   const serviceTags: string[] = [
-    "Presentations", "Logos", "Social Media", "Email", 
-    "Packaging", "Landing pages", "Display ads", "User interface"
+    "Websites",
+    "Marketing Videos",
+    "Logos",
+    "Social Media Management",
+    "Content Writing",
+    "Graphic Design",
+    "E-commerce Solutions",
   ];
   
   // Infinite scrolling animation for the service tags
@@ -94,38 +102,30 @@ const DesignSubscriptionSection: React.FC = () => {
         
         {/* Three Column Layout */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {/* Subscribe Box */}
+         
           <div className="rounded-3xl overflow-hidden bg-gradient-to-br from-stone-800 to-stone-950 p-8 text-white h-full flex flex-col">
             <div className="flex-grow mb-6 flex items-center justify-center">
-              <div 
-                className="relative cursor-pointer" 
-                onClick={flipToNextCard}
-                style={{ perspective: "1000px" }}
-              >
-                {/* Main visible card */}
-                <div 
-                  className={`relative w-40 h-48 rounded-2xl shadow-lg transition-all duration-500 ${
-                    isFlipping ? 'opacity-0' : 'opacity-100'
-                  }`}
-                  style={{ 
-                    transform: isFlipping ? 'rotateY(180deg)' : 'rotateY(0deg)',
-                    transformStyle: 'preserve-3d' 
+              <div className="relative w-48 h-48">
+                <motion.div
+                  className="w-full h-full"
+                  initial={{ scale: 0.9, opacity: 0.5 }}
+                  animate={{ 
+                    scale: [0.9, 1.1, 0.9],
+                    opacity: [0.5, 1, 0.5]
+                  }}
+                  transition={{
+                    duration: 3,
+                    repeat: Infinity,
+                    ease: "easeInOut"
                   }}
                 >
-                  <div className={`absolute inset-0 ${cards[currentCardIndex].bgColor} rounded-2xl p-3`}>
-                    <div className="text-sm text-black font-medium">
-                      {cards[currentCardIndex].title}
-                      <br />
-                      <strong>{cards[currentCardIndex].subtitle}</strong>
-                      <br />
-                      {cards[currentCardIndex].text}
-                    </div>
-                  </div>
-                </div>
-                
-                {/* Background cards for effect */}
-                <div className="absolute -top-4 -left-4 bg-pink-400 rounded-2xl w-40 h-48 transform -rotate-6 shadow-lg z-0"></div>
-                <div className="absolute -bottom-8 -right-4 bg-zinc-900 rounded-2xl w-40 h-48 transform rotate-3 shadow-lg z-0"></div>
+                  <Image
+                    src={sv}
+                    alt="Unorthodox ideas"
+                    fill
+                    className="object-contain"
+                  />
+                </motion.div>
               </div>
             </div>
             <div>
@@ -133,7 +133,7 @@ const DesignSubscriptionSection: React.FC = () => {
               <p className="text-lg">
                 Go beyond the ordinary with our beyond normal ideas.
               </p>
-              <div className="mt-2 text-sm opacity-75">Click on the cards to see more examples</div>
+             
             </div>
           </div>
         

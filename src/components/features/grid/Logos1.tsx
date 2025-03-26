@@ -7,7 +7,7 @@ import {LogoCarousel} from "./LogoCarousel"
 
 export function Logos1() {
   return (
-    <div className="space-y-8 bg-beige bg-dot-dot1  py-24">
+    <div className="space-y-8 bg-beige bg-dot-dot1  pb-24">
       <div className="w-full max-w-screen-lg mx-auto flex flex-col items-center space-y-8">
         <div className="text-center">
           <GradientHeading >

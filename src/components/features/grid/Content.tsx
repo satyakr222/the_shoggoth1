@@ -11,7 +11,7 @@ import { SectionHeadingSpacing } from "@/components/utils/SectionHeadingSpacing"
 
 export const Content = () => {
   return (
-    <section className="bg-beige bg-dot-dot1 pb-40">
+    <section className="bg-beige bg-dot-dot1 pb-5">
       <MaxWidthWrapper className="relative z-20 pb-20 pt-20 md:pb-28 md:pt-40">
         <SectionHeadingSpacing>
           <SectionHeading>

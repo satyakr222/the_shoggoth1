@@ -27,7 +27,8 @@ export function Shivaji() {
           alt="hero"
           height={720}
           width={1400}
-          className="mx-auto rounded-2xl object-cover h-full object-left-top"
+          className="mx-auto rounded-2xl object-cover h-full object-center"
+          style={{ objectPosition: "center center" }}
           draggable={false}
         />
       </ContainerScroll>

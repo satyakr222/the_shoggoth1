@@ -18,7 +18,7 @@ import { FiBriefcase, FiPenTool, FiTarget } from "react-icons/fi";
 
 export const LongCard = () => {
   return (
-    <div className="col-span-1 h-[200px] lg:col-span-3 lg:h-[300px]">
+    <div className="col-span-2 h-fit  h-[300px]  lg:h-[300px]">
       <Card className="relative overflow-hidden bg-gradient-to-r from-zinc-950 to-blue-950 border border-zinc-800 rounded-lg shadow-lg"> 
       <div className="absolute inset-0 z-0 opacity-10">
           <motion.svg

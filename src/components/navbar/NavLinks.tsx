@@ -8,14 +8,14 @@ export const NavLinks = () => {
         <NavLink href="/#features">Serivces</NavLink>
       </li>
       <li>
-        <NavLink href="/#testimonials">About</NavLink>
+        <NavLink href="/#about">About</NavLink>
       </li>
       <li>
         <NavLink href="/#testimonials">Testimonials</NavLink>
       </li>
       <li>
-        <NavLink href="/#" external>
-          Careers
+        <NavLink href="/#work" external>
+          Our Work
         </NavLink>
       </li>
     </ul>

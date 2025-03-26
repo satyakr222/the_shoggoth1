@@ -128,10 +128,10 @@ interface CardProps {
             scale,
             top: `calc(-5vh + ${i * 25}px)`,
           }}
-          className="flex flex-row-reverse relative -top-[25%] h-[450px] w-[70%] rounded-md p-10 origin-top"
+          className="flex flex-col md:flex-row-reverse relative -top-[25%] h-auto md:h-[450px] w-[90%] md:w-[70%] rounded-md p-4 md:p-10 origin-top"
         >
-          {/* Image section - left side in the UI */}
-          <div className="relative w-[50%] h-full rounded-lg overflow-hidden">
+          {/* Image section - top on mobile, left side on desktop */}
+          <div className="relative w-full md:w-[50%] h-[200px] md:h-full rounded-lg overflow-hidden mb-4 md:mb-0">
             <motion.div
               className="w-full h-full"
               style={{ scale: imageScale }}
@@ -145,15 +145,15 @@ interface CardProps {
             </motion.div>
           </div>
   
-          {/* Content section - right side in the UI */}
-          <div className="w-[50%] pr-16 flex flex-col justify-center text-white">
+          {/* Content section - bottom on mobile, right side on desktop */}
+          <div className="w-full md:w-[50%] pr-0 md:pr-16 flex flex-col justify-center text-white">
             {/* Categories */}
             {categories && categories.length > 0 && (
               <div className="flex flex-wrap gap-2 mb-4">
                 {categories.map((category, index) => (
                   <span 
                     key={index} 
-                    className="text-sm border border-white rounded-full px-4 py-1"
+                    className="text-xs md:text-sm border border-white rounded-full px-2 md:px-4 py-1"
                   >
                     {category}
                   </span>
@@ -162,23 +162,26 @@ interface CardProps {
             )}
             
             {/* Title */}
-            <h2 className="text-4xl font-bold mb-6">{title}</h2>
+            <h2 className="text-2xl md:text-4xl font-bold mb-3 md:mb-6">{title}</h2>
             
-            {/* Description */}
-            <p className="text-base mb-8">{description}</p>
+            {/* Description - truncated on mobile */}
+            <p className="text-sm md:text-base mb-4 md:mb-8 line-clamp-3 md:line-clamp-none">
+              {description}
+            </p>
             
             {/* See full case study link */}
             <a 
               href="#"
-              className="flex items-center gap-2 underline cursor-pointer"
+              className="flex items-center gap-2 underline cursor-pointer text-sm md:text-base"
             >
               See full case study
               <svg
-                width="18"
-                height="18"
+                width="16"
+                height="16"
                 viewBox="0 0 24 24"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
+                className="md:w-[18px] md:h-[18px]"
               >
                 <path
                   d="M16.004 9.414L7.397 18.021L5.983 16.607L14.589 8H7.004V6H18.004V17H16.004V9.414Z"

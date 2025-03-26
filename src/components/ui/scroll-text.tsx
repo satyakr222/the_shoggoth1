@@ -13,7 +13,7 @@ function TimelineAnimation() {
   const heroRef = useRef(null);
 
   return (
-    <div className="bg-beige bg-dot-black/[0.2] min-h-screen">
+    <div id='about' className="bg-beige bg-dot-black/[0.2] min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <GradientHeading 
@@ -25,6 +25,7 @@ function TimelineAnimation() {
 
         {/* Section 1: Hero/About */}
         <section 
+    
           ref={heroRef}
           className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 py-8 md:py-12"
         >

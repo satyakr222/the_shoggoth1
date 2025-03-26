@@ -1,38 +1,44 @@
 import React, { useEffect, useRef } from "react";
 import { animate, useInView } from "framer-motion";
-import { CornerBlur } from "@/components/utils/CornerBlur";
+import { GradientHeading } from "./../../ui/GradientHeading";
 
 export const Stats = () => {
   return (
     <div className="relative overflow-hidden border-y bg-beige bg-dot-dot1">
       <div className="relative z-20 mx-auto max-w-3xl px-4 py-12">
+      <div className="text-center">
+          <GradientHeading >
+            Client  <span className="bg-gradient-to-br from-green-300 to-green-700 bg-clip-text text-transparent">
+              Impact
+            </span>
+          </GradientHeading>
+        
+        </div>
         <h2 className="mx-auto mb-9 text-dark block w-fit bg-gradient-to-br from-zinc-700 to-zinc-900 bg-clip-text text-center text-lg text-transparent">
-          Have hard stats? Numbers don't lie!
+        Here’s a quick look at our success and the impact we’ve made for our clients over the years.
         </h2>
 
         <div className="flex flex-col items-center justify-center sm:flex-row">
           <Stat
-            num={69}
-            suffix="%"
-            subheading="Lorem ipsum dolor sit amet consectetur"
+            num={8}
+            suffix="+"
+            subheading="Years of experience"
           />
           <div className="h-[1px] w-12 bg-zinc-600 sm:h-12 sm:w-[1px]" />
           <Stat
-            num={42}
-            decimals={1}
-            suffix="K+"
-            subheading="Lorem ipsum dolor sit amet consectetur"
+            num={40}
+            suffix="+"
+            subheading="Successful projects"
           />
           <div className="h-[1px] w-12 bg-zinc-600 sm:h-12 sm:w-[1px]" />
           <Stat
-            num={69}
-            suffix="B+"
-            subheading="Lorem ipsum dolor sit amet consectetur"
+            num={200}
+            suffix="k+"
+            subheading="Impressions generated"
           />
         </div>
       </div>
 
-      <CornerBlur />
     </div>
   );
 };

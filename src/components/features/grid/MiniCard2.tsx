@@ -7,7 +7,8 @@ import { CornerBlur } from "@/components/utils/CornerBlur";
 
 export const MiniCard2 = () => {
   return (
-    <Card className="flex flex-col p-6 h-full relative overflow-hidden bg-white/5 backdrop-blur-sm">
+    <div className="col-span-2 h-[404px] md:h-[434px] md:col-span-1">
+       <Card className=" flex flex-col p-6 h-full relative overflow-hidden bg-white/5 backdrop-blur-sm">
       {/* Background code pattern */}
       <div className="absolute top-0 right-0 w-full h-full opacity-5 pointer-events-none overflow-hidden">
           <motion.div
@@ -219,6 +220,9 @@ export const MiniCard2 = () => {
 
       
     </Card>
+    </div>
+    
+   
   );
 };
 
