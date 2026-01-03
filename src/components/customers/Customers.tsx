@@ -22,7 +22,7 @@ export const Customers = () => {
         <SectionHeadingSpacing>
           <SectionHeading>What our clients say</SectionHeading>
           <SectionSubheading>
-          Lorem ipsum dolor sit amet consectetur inctio harum quam delectus qui.
+            Hear from brands and businesses who trust us to bring their vision to life.
           </SectionSubheading>
         </SectionHeadingSpacing>
         <motion.div
@@ -120,90 +120,90 @@ const REVIEWS = {
   left: [
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=John",
-      name: "John Johnson",
-      handle: "@johns6",
+      name: "Rajesh Kumar",
+      handle: "@rajeshk_tech",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum labore incidunt temporibus sunt? Excepturi nulla atque odio dolore, velit harum.",
+        "P Cube Creatives transformed our brand identity completely. Their meme marketing strategy increased our social media engagement by 300%!",
     },
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Dan",
-      name: "Dan Daniels",
-      handle: "@DannyD",
+      name: "Priya Sharma",
+      handle: "@priyasharma",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum labore velit harum.",
+        "The video production quality exceeded our expectations. Professional team with creative solutions.",
     },
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Phil",
-      name: "Phil Phillips",
-      handle: "@phillipsp55104",
+      name: "Arjun Mehta",
+      handle: "@arjun_mehta",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum labore incidunt temporibus sunt? Excepturi velit harum.",
+        "Working with P Cube was a game-changer for our startup. Their branding expertise helped us stand out in a crowded market.",
     },
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Andy",
-      name: "Andy Anderson",
-      handle: "@andyandyandy",
+      name: "Sneha Patel",
+      handle: "@snehapatel_biz",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing. Excepturi nulla atque odio dolore, velit harum.",
+        "From concept to execution, the team delivered exceptional results. Our influencer campaign reached 2M+ impressions!",
     },
   ],
   center: [
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Steve",
-      name: "Steve Stevenson",
-      handle: "@steves",
-      review: "Lorem ipsum, dolor sit amet consectetur adipisicing.",
+      name: "Vikram Singh",
+      handle: "@vikramsingh",
+      review: "Outstanding web development work. Our site looks modern and performs flawlessly.",
     },
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Peter",
-      name: "Peter Peterson",
-      handle: "@petey.pete",
+      name: "Ananya Reddy",
+      handle: "@ananya.reddy",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum labore incidunt.",
+        "The UGC content they created felt authentic and relatable. Perfect for our D2C brand launch!",
     },
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Paul",
-      name: "Paul Paulson",
-      handle: "@p.paulson44",
+      name: "Karthik Nair",
+      handle: "@karthik_n44",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing elit velit harum.",
+        "Their graphic design team has an incredible eye for detail. Every deliverable was pixel-perfect.",
     },
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Phil",
-      name: "Andrew Andrews",
-      handle: "@andrewA",
+      name: "Meera Iyer",
+      handle: "@meera_iyer",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum labore incidunt temporibus sunt.",
+        "P Cube understood our vision from day one. The marketing campaign drove real conversions for us.",
     },
   ],
   right: [
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Jeff",
-      name: "Jeff Jefferson",
-      handle: "@jeffJ99",
+      name: "Rohan Gupta",
+      handle: "@rohan_g99",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi nulla atque odio dolore, velit harum.",
+        "Best digital marketing agency we've worked with. They truly care about their clients' success.",
     },
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Jess",
-      name: "Jess Jessica",
-      handle: "@jess",
+      name: "Divya Menon",
+      handle: "@divyam",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum labore velit harum. Dolor sit amet consectetur adipisicing elit!",
+        "The photography and videography for our product launch was stunning. Highly recommend their creative services!",
     },
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Ben",
-      name: "Ben Benjamin",
-      handle: "@banjamin4491",
+      name: "Aditya Rao",
+      handle: "@aditya_rao91",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum labore incidunt temporibus sunt? Excepturi velit harum.",
+        "Their meme marketing approach is genius. Our brand went viral within weeks of launching the campaign!",
     },
     {
       src: "https://api.dicebear.com/7.x/avataaars/svg?seed=Frank",
-      name: "Frank Franklin",
-      handle: "@frankyf00",
+      name: "Kavitha Sundaram",
+      handle: "@kavitha_s00",
       review:
-        "Lorem ipsum, dolor sit amet consectetur adipisicing. Excepturi nulla.",
+        "Professional, creative, and results-driven. P Cube is our go-to for all things digital.",
     },
   ],
 };

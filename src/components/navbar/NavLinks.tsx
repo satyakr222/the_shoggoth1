@@ -5,7 +5,7 @@ export const NavLinks = () => {
   return (
     <ul className="flex gap-3 text-zinc-400 md:gap-9">
       <li>
-        <NavLink href="/#features">Serivces</NavLink>
+        <NavLink href="/#features">Services</NavLink>
       </li>
       <li>
         <NavLink href="/#about">About</NavLink>

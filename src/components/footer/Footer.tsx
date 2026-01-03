@@ -7,7 +7,7 @@ import Link from "next/link";
 
 export const Footer = () => {
   return (
-    <footer className="relative overflow-hidden py-12">
+    <footer className="relative overflow-hidden py-12 bg-zinc-950">
       <MaxWidthWrapper className="relative z-20 grid grid-cols-12 gap-x-1.5 gap-y-6">
         <LogoColumn />
         <GenericColumn
@@ -107,7 +107,7 @@ const GenericColumn = ({
 }) => {
   return (
     <div className="col-span-6 space-y-2 text-sm md:col-span-2">
-      <span className="block text-zinc-50">{title}</span>
+      <span className="block text-zinc-50 font-medium">{title}</span>
       {links.map((l) => (
         <Link
           key={l.title}

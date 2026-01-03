@@ -25,18 +25,18 @@ export const ServiceCards = () => (
       title="Web Design and Development"
       description="We create websites that are not only visually stunning but also user-friendly and functional. We use the latest technologies and best practices to ensure your website is fast, secure and easy to navigate."
     />
-    
+
     <Card
       iconSrc={fourth}
       title="Marketing"
       description="Be the trendsetter with our smart marketing! We use cool ideas like meme marketing and team-ups with influencers to create excitement and connect with people."
     />
-   <Card
+    <Card
       iconSrc={third}
       title="Video Production"
       description="Let your brand shine with our video production services. We create compelling videos that engage your audience, tell your story and leave a lasting impression."
-    
-    /> 
+
+    />
     <Card
       iconSrc={fifth}
       title="Photography"
@@ -63,12 +63,12 @@ const Card = ({
   description: string;
 }) => {
   return (
-    <div className="bg-white p-8 rounded-lg shadow-sm flex-1 flex flex-col">
+    <div className="bg-white p-8 rounded-lg shadow-sm flex-1 flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:border-green-200 border border-transparent cursor-pointer">
       <div className="mb-6">
         {iconSrc ? (
           <div className="relative w-[60px] h-[60px] ">
-            <Image 
-              src={iconSrc} 
+            <Image
+              src={iconSrc}
               alt={title}
               width={60}
               height={60}

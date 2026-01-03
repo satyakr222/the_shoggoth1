@@ -10,18 +10,19 @@ import { useRouter } from "next/router";
 export const CTA = () => {
   const router = useRouter();
   return (
-    <section className="relative overflow-hidden  bg-beige bg-dot-dot1 py-10">
+    <section className="relative overflow-hidden bg-beige bg-dot-dot1 py-16 md:py-24">
       <MaxWidthWrapper className="relative z-20 flex flex-col items-center justify-center">
-  
+
         <motion.h1
           initial={{
             y: 25,
             opacity: 0,
           }}
-          animate={{
+          whileInView={{
             y: 0,
             opacity: 1,
           }}
+          viewport={{ once: true }}
           transition={{
             duration: 1.25,
             delay: 0.25,
@@ -29,10 +30,10 @@ export const CTA = () => {
           }}
           className="mb-9 max-w-xl text-center text-3xl font-bold leading-tight text-black sm:text-4xl sm:leading-tight md:text-5xl md:leading-tight"
         >
-    Ready to stand out? 
+          Ready to stand out?
 
 
-    Let’s get started!
+          Let’s get started!
 
 
 
@@ -42,10 +43,11 @@ export const CTA = () => {
             y: 25,
             opacity: 0,
           }}
-          animate={{
+          whileInView={{
             y: 0,
             opacity: 1,
           }}
+          viewport={{ once: true }}
           transition={{
             duration: 1.25,
             delay: 0.75,
@@ -57,13 +59,13 @@ export const CTA = () => {
             onClick={() => router.push("/signin")}
             className="flex items-center gap-2"
           >
-           Contact Us
+            Contact Us
             <FiArrowRight />
           </SplashButton>
-    
+
         </motion.div>
       </MaxWidthWrapper>
-     
+
     </section>
   );
 };
