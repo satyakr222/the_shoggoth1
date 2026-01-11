@@ -1,0 +1,23 @@
+import React from "react";
+import { NavLink } from "./NavLink";
+
+export const NavLinks = () => {
+  return (
+    <ul className="flex gap-3 text-zinc-400 md:gap-9">
+      <li>
+        <NavLink href="/#features">Services</NavLink>
+      </li>
+      <li>
+        <NavLink href="/#about">About</NavLink>
+      </li>
+      <li>
+        <NavLink href="/#testimonials">Testimonials</NavLink>
+      </li>
+      <li>
+        <NavLink href="/#work" external>
+          Our Work
+        </NavLink>
+      </li>
+    </ul>
+  );
+};
