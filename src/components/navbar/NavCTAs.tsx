@@ -8,7 +8,7 @@ export const NavCTAs = () => {
   return (
     <div className="flex items-center gap-2">
       <SplashButton
-        onClick={() => router.push("/port1")}
+        onClick={() => router.push("/contact")}
         className="px-4 py-1 text-base text-zinc-100 bg-gradient-to-r from-green-400 to-green-600 hover:from-green-500 hover:to-green-700"
       
       >

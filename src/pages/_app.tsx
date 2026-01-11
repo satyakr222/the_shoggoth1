@@ -1,4 +1,5 @@
 import { NavBar } from "@/components/navbar/NavBar";
+import { WhatsAppFloat } from "@/components/utils/WhatsAppFloat";
 import "@/styles/globals.css";
 import type { AppProps } from "next/app";
 
@@ -7,6 +8,7 @@ export default function App({ Component, pageProps }: AppProps) {
     <>
       <NavBar />
       <Component {...pageProps} />
+      <WhatsAppFloat />
     </>
   );
 }
