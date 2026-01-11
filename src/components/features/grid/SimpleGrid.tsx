@@ -1,6 +1,6 @@
 import React from "react";
 
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 // Import SVG files
 import first from "./../../../../public/cards/1.svg";
 import second from "./../../../../public/cards/2.svg";
@@ -57,28 +57,29 @@ const Card = ({
   description,
 }: {
   icon?: React.ReactNode;
-  iconSrc?: string;
+  iconSrc?: StaticImageData | string;
 
   title: string;
   description: string;
 }) => {
   return (
-    <div className="bg-white p-8 rounded-lg shadow-sm flex-1 flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:border-green-200 border border-transparent cursor-pointer">
+    <div className="bg-white p-8 rounded-lg shadow-sm flex-1 flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:border-emerald-200 border border-emerald-50 cursor-pointer">
       <div className="mb-6">
         {iconSrc ? (
-          <div className="relative w-[60px] h-[60px] ">
+          <div className="relative flex h-16 w-16 items-center justify-center overflow-hidden rounded-xl bg-emerald-50 ring-1 ring-emerald-100 shadow-sm">
             <Image
               src={iconSrc}
               alt={title}
-              width={60}
-              height={60}
+              fill
+              sizes="64px"
+              className="object-contain p-3"
             />
           </div>
         ) : (
           icon
         )}
       </div>
-      <h3 className="text-2xl font-bold text-black mb-4">{title}</h3>
+      <h3 className="text-2xl font-bold text-emerald-900 mb-4">{title}</h3>
       <p className="text-gray-700">{description}</p>
     </div>
   );

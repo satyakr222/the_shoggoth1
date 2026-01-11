@@ -115,7 +115,7 @@ const Ping = () => {
     <div className="absolute bottom-3 right-3 w-16 h-16 flex items-center justify-center">
       <div className="relative">
         <motion.div
-          className="absolute inset-0 rounded-full bg-blue-500/20"
+          className="absolute inset-0 rounded-full bg-emerald-500/20"
           animate={{
             scale: [1, 1.5, 1],
             opacity: [0.2, 0, 0.2]
@@ -127,7 +127,7 @@ const Ping = () => {
           }}
         />
         <motion.div
-          className="w-2 h-2 rounded-full bg-blue-600"
+          className="w-2 h-2 rounded-full bg-emerald-600"
           animate={{
             scale: [1, 1.2, 1]
           }}
@@ -145,7 +145,7 @@ const Ping = () => {
 const Band = ({ delay }: { delay: number }) => {
   return (
     <motion.div
-      className="absolute h-0.5 bg-gradient-to-r from-transparent via-blue-500/30 to-transparent"
+      className="absolute h-0.5 bg-gradient-to-r from-transparent via-emerald-500/30 to-transparent"
       style={{ width: "100%", left: 0 }}
       initial={{ top: -10, opacity: 0 }}
       animate={{

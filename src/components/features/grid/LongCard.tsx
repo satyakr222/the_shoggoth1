@@ -19,7 +19,7 @@ import { FiBriefcase, FiPenTool, FiTarget } from "react-icons/fi";
 export const LongCard = () => {
   return (
     <div className="col-span-2 h-fit  h-[300px]  lg:h-[300px]">
-      <Card className="relative overflow-hidden bg-gradient-to-r from-zinc-950 to-blue-950 border border-zinc-800 rounded-lg shadow-lg"> 
+      <Card className="relative overflow-hidden bg-gradient-to-r from-zinc-950 to-emerald-950 border border-zinc-800 rounded-lg shadow-lg"> 
       <div className="absolute inset-0 z-0 opacity-10">
           <motion.svg
             width="100%"
@@ -47,8 +47,8 @@ export const LongCard = () => {
             </pattern>
             <defs>
               <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#3B82F6" />
-                <stop offset="100%" stopColor="#1E40AF" />
+                <stop offset="0%" stopColor="#22C55E" />
+                <stop offset="100%" stopColor="#065F46" />
               </linearGradient>
             </defs>
             <rect width="100%" height="100%" fill="url(#brandPattern)" />
@@ -87,17 +87,17 @@ export const LongCard = () => {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
           >
-            <div className="flex items-center gap-2 bg-blue-900/30 px-3 py-1.5 rounded-full">
-              <FiPenTool className="text-blue-400" />
-              <span className="text-sm text-blue-200">Brand Identity</span>
+            <div className="flex items-center gap-2 bg-emerald-900/30 px-3 py-1.5 rounded-full">
+              <FiPenTool className="text-emerald-300" />
+              <span className="text-sm text-emerald-100">Brand Identity</span>
             </div>
-            <div className="flex items-center gap-2 bg-blue-900/30 px-3 py-1.5 rounded-full">
-              <FiTarget className="text-blue-400" />
-              <span className="text-sm text-blue-200">Positioning</span>
+            <div className="flex items-center gap-2 bg-emerald-900/30 px-3 py-1.5 rounded-full">
+              <FiTarget className="text-emerald-300" />
+              <span className="text-sm text-emerald-100">Positioning</span>
             </div>
-            <div className="flex items-center gap-2 bg-blue-900/30 px-3 py-1.5 rounded-full">
-              <FiBriefcase className="text-blue-400" />
-              <span className="text-sm text-blue-200">Strategy</span>
+            <div className="flex items-center gap-2 bg-emerald-900/30 px-3 py-1.5 rounded-full">
+              <FiBriefcase className="text-emerald-300" />
+              <span className="text-sm text-emerald-100">Strategy</span>
             </div>
           </motion.div>
         </div>
@@ -158,7 +158,7 @@ const SpinningLogos = () => {
           sizes.iconWrapperWidth +
           sizes.ringPadding,
       }}
-      className="absolute right-0 top-0 z-0 grid translate-x-1/3 place-content-center rounded-full bg-blue-900/50 shadow-inner"
+      className="absolute right-0 top-0 z-0 grid translate-x-1/3 place-content-center rounded-full bg-emerald-900/40 shadow-inner"
     >
       <motion.div
         initial={{ rotate: 0 }}
@@ -194,7 +194,7 @@ const SpinningLogos = () => {
               initial={{ rotate: 0 }}
               animate={{ rotate: -360 }}
               transition={TRANSITION}
-              className="absolute grid place-content-center rounded-full bg-gradient-to-br from-blue-500 to-blue-800 text-blue-50 shadow-lg"
+              className="absolute grid place-content-center rounded-full bg-gradient-to-br from-emerald-500 to-emerald-800 text-emerald-50 shadow-lg"
             >
               <icon.Icon
                 style={{

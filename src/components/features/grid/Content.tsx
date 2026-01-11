@@ -27,7 +27,7 @@ export const Content = () => {
         </SectionHeadingSpacing>
 
         <Grid />
-        <div className="my-12 h-[1px] w-full bg-gradient-to-r from-b-800/0 via-blue-400/50 to-blue-800/0 md:my-20" />
+        <div className="my-12 h-[1px] w-full bg-gradient-to-r from-emerald-800/0 via-emerald-400/50 to-emerald-800/0 md:my-20" />
         <ServiceCards />
       </MaxWidthWrapper>
     </section>
